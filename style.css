@@ -18,6 +18,15 @@ header {
   padding: 20px 40px;
 }
 
+header h1 {
+  display: inline-block;
+  background-color: #000;
+  color: #fff;
+  padding: 5px 15px;
+  font-size: 24px;
+}
+
+
 nav ul {
   display: flex;
   list-style: none;
@@ -38,9 +47,6 @@ nav a {
   max-width: 800px;
   margin: 80px auto;
   text-align: center;
-  display: flex;
-  align-items: center;
-  gap: 40px;
 }
 
 #about h2 {
@@ -49,19 +55,12 @@ nav a {
 }
 
 #about h3 {
-  margin-bottom: 20px;
+  margin-bottom: 10px;
+  text-align: left;
 }
 
 #about p {
   color: #555;
-}
-
-#about img {
-  width: 150px;
-  height: 150px;
-  border-radius: 50%;
-  object-fit: cover;
-  margin-bottom: 20px;
 }
 
 .bicycle-items {
@@ -71,8 +70,9 @@ nav a {
 }
 
 .item {
-  width: 32%;
+  width: 33%;
   text-align: center;
+  padding: 15px;
 }
 
 .item img {
@@ -82,7 +82,7 @@ nav a {
 
 #bicycle {
   max-width: 1000px;
-  margin: 0 auto 100px auto;
+  margin: 0 auto 110px auto;
   text-align: center;
 }
 
@@ -91,9 +91,6 @@ nav a {
   margin-bottom: 40px;
 }
 
-.item {
-  width: 30%;
-}
 
 .item h3 {
   margin: 15px 0;
@@ -104,18 +101,11 @@ nav a {
   color: #555;
 }
 
-.item {
-  padding: 15px;
-}
-
 #about .about-content {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 30px;
-}
-
-#about .about-text {
-  text-align: left;
 }
 
 #about img {
@@ -125,3 +115,46 @@ nav a {
   object-fit: cover;
 }
 
+.section-title {
+  font-size: 32px;
+  border-bottom: 2px solid #000;
+  display: inline-block;
+  padding-bottom: 1px;
+  margin-bottom: 30px;
+}
+
+
+footer {
+  text-align: center;
+  font-size: 12px;
+  padding: 20px 0;
+  color: #555;
+}
+
+@media screen and (max-width: 600px) {
+
+  #about .about-content {
+    flex-direction: column;
+  }
+
+  #about .about-text {
+    text-align: left;
+    width: 80%;
+    margin: 0 auto;
+  }
+
+  #about p {
+    font-size: 13px;
+  }
+
+  .bicycle-items {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .item {
+    width: 90%;
+  }
+
+}
